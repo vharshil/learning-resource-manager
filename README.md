@@ -153,18 +153,12 @@ Errors return `{ "message": "..." }`, plus `fields` when specific form fields ar
 - **Filtering happens in SQL,** so the browser only downloads matching rows.
 - **Input is checked three times:** in the form for quick feedback, in the API for security, and in the database as a last line of defence.
 
-## Deployment (optional)
 
-The Express server also serves the built frontend, so one web service is enough. On a host such as Render:
-
-1. Create a PostgreSQL database and copy its connection string.
-2. Create a Node web service from this repository with build command `npm run build` and start command `npm start`.
-3. Set `DATABASE_URL` to the connection string.
-4. Once, from your own computer, put the hosted connection string in `server/.env` and run `npm run db:setup`.
 
 ## Use of AI
 
-The assignment allows AI tools. Claude, an AI assistant, was used to generate most of the code, the interface design, the tests and this documentation. It also proposed Memory Mode and the bookshelf idea, after being asked for a standout feature and a more creative interface.
+I used Claude, an AI assistant, as the assignment allows. It helped with ideas and design, and wrote most of the code, tests and documentation.
+I directed the work and made choices along the way. I asked for a feature beyond the brief and a more creative interface, then rejected the first bright yellow version in favour of a more professional look. I also set up PostgreSQL, ran and tried the app on my own computer, and fixed a port conflict with the assistant's help.
 
 ## Screenshots
 
