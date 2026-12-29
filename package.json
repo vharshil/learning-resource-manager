@@ -1,0 +1,11 @@
+{
+  "name": "learning-resource-manager",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mini Learning Resource Manager: React, Express and PostgreSQL",
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "build": "npm --prefix server ci && npm --prefix client ci --include=dev && npm --prefix client run build",
+    "start": "npm --prefix server start"
+  }
+}
